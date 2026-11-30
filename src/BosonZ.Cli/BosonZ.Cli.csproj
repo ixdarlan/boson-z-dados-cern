@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <!-- Não pode ser "bosonz": no Windows colidiria com BosonZ.dll, a biblioteca. -->
+    <AssemblyName>boson-z-cli</AssemblyName>
+    <RootNamespace>BosonZ.Cli</RootNamespace>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\BosonZ\BosonZ.csproj" />
+  </ItemGroup>
+
+</Project>

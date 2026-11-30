@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>BosonZ</RootNamespace>
+    <Description>Análise de 100 mil pares de múons do CMS (CERN Open Data, 2011): massa invariante, ajustes dos picos e figuras.</Description>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="SkiaSharp" />
+    <!-- Bibliotecas nativas do Skia para Linux (CI no GitHub Actions); no Windows vêm no pacote principal. -->
+    <PackageReference Include="SkiaSharp.NativeAssets.Linux.NoDependencies" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="BosonZ.Testes" />
+  </ItemGroup>
+
+</Project>

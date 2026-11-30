@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/BosonZ.Cli/BosonZ.Cli.csproj" />
+    <Project Path="src/BosonZ/BosonZ.csproj" />
+  </Folder>
+  <Folder Name="/testes/">
+    <Project Path="testes/BosonZ.Testes/BosonZ.Testes.csproj" />
+  </Folder>
+</Solution>

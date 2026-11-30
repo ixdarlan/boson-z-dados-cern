@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "Se usar este trabalho, cite-o como abaixo."
+type: software
+title: "Descobrindo o bóson Z com dados abertos do CERN"
+abstract: >-
+  Análise de 100 mil colisões com dois múons registradas pelo detector CMS
+  em 2011 (CERN Open Data, registro 545): massa invariante, espectro com os
+  picos das ressonâncias de ρ/ω a Z, massas do J/ψ e do ϒ(1S) por ajuste
+  gaussiano e massa, largura natural e resolução do pico do Z por ajuste do
+  perfil de Voigt.
+authors:
+  - family-names: Alencar
+    given-names: Darlan
+repository-code: "https://github.com/ixdarlan/boson-z-dados-cern"
+license:
+  - MIT
+  - CC-BY-4.0
+version: 2.0.0
+keywords:
+  - física de partículas
+  - bóson Z
+  - massa invariante
+  - CMS
+  - CERN Open Data
+  - perfil de Voigt
+  - ciência de dados
+references:
+  - type: database
+    title: "Datasets derived from the Run2011A SingleElectron, SingleMu, DoubleElectron, and DoubleMu primary datasets"
+    authors:
+      - family-names: McCauley
+        given-names: Thomas
+    year: 2017
+    publisher:
+      name: "CERN Open Data Portal"
+    url: "https://opendata.cern.ch/record/545"
+    license: CC0-1.0
+  - type: article
+    title: "Review of Particle Physics"
+    authors:
+      - family-names: Navas
+        given-names: S.
+      - name: "Particle Data Group"
+    journal: "Physical Review D"
+    volume: 110
+    start: "030001"
+    year: 2024
+    doi: 10.1103/PhysRevD.110.030001

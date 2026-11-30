@@ -1,0 +1,14 @@
+{
+  "descricao": "Cópia congelada dos dados usados na análise. O SHA-256 dos .gz é o do conteúdo descomprimido.",
+  "arquivos": {
+    "Dimuon_DoubleMu.csv.gz": {
+      "fonte": "McCauley, T. (2017), CERN Open Data Portal, registro 545 (CMS, Run2011A, DoubleMu), CC0",
+      "registro": "https://opendata.cern.ch/record/545",
+      "url": "https://opendata.cern.ch/record/545/files/Dimuon_DoubleMu.csv",
+      "baixado_em": "2026-11-30T01:05:16Z",
+      "linhas": 100000,
+      "checksum_cern": "adler32:5b87a72a",
+      "sha256": "58caa45c580f8bcf4b457281c8525a56de0e0b8eb0e0b29e86a9b655a8e64d35"
+    }
+  }
+}
